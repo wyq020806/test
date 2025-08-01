@@ -1,0 +1,1 @@
+add_double.vhd,vhdl,xil_defaultlib,../../../../FpMul.srcs/sources_1/ip/add_double/sim/add_double.vhd,
